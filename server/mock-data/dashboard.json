@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "totalStudents": "1,230",
+    "activeStaff": "85",
+    "todaysAttendance": "92%",
+    "openAlerts": "5"
+  },
+  "attendanceTrends": {
+    "weekly": "94.5%",
+    "change": "+1.2%",
+    "data": [
+      { "day": "Mon", "value": 90 },
+      { "day": "Tue", "value": 70 },
+      { "day": "Wed", "value": 80 },
+      { "day": "Thu", "value": 95 },
+      { "day": "Fri", "value": 98 }
+    ]
+  },
+  "recentActivity": [
+    { "id": 1, "description": "New student 'Jane Doe' was enrolled in Grade 10.", "time": "2 mins ago" },
+    { "id": 2, "description": "Attendance report for 'Grade 12' was generated.", "time": "15 mins ago" },
+    { "id": 3, "description": "A new staff leave request is pending approval.", "time": "1 hour ago" }
+  ]
+}

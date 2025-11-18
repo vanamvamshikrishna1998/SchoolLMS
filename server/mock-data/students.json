@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "John Doe", "classId": 1 },
+  { "id": 2, "name": "Jane Smith", "classId": 1 },
+  { "id": 3, "name": "Peter Jones", "classId": 2 },
+  { "id": 4, "name": "Mary Williams", "classId": 2 },
+  { "id": 5, "name": "David Brown", "classId": 3 }
+]
